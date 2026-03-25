@@ -26,21 +26,6 @@ It showcases how a static web application can be:
 
 ---
 
-## 📁 Project Structure
-
-expense-tracker-devops/
-│
-├── index.html
-├── html/
-│   └── index.html
-├── Dockerfile
-├── docker-compose.yml
-├── nginx.conf
-├── deployment.yaml
-├── service.yaml
-
----
-
 ## 🐳 Docker Usage
 
 ### Build Image
